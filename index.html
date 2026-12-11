@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>USSD Gaza — تحميل النسخة الرسمية الموقّعة (Release APK)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+          },
+          colors: {
+            slateDark: '#070d19',
+            panelDark: '#0e182c',
+            emeraldGaza: '#10b981',
+            goldGaza: '#f59e0b',
+            skyGaza: '#38bdf8',
+          },
+          boxShadow: {
+            glass: '0 24px 60px rgba(2, 6, 23, 0.55)',
+            emeraldGlow: '0 0 32px rgba(16, 185, 129, 0.25)',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: #070d19;
+      color: #f8fafc;
+      overflow-x: hidden;
+    }
+
+    .glass-card {
+      background: rgba(15, 23, 42, 0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+    }
+
+    .hero-grid {
+      background-image:
+        radial-gradient(circle at 18% 15%, rgba(16, 185, 129, 0.16), transparent 42%),
+        radial-gradient(circle at 85% 22%, rgba(56, 189, 248, 0.14), transparent 45%),
+        radial-gradient(circle at 50% 90%, rgba(245, 158, 11, 0.08), transparent 48%);
+    }
+
+    .numeric-ltr {
+      direction: ltr;
+      unicode-bidi: isolate;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .step-node-active {
+      border-color: rgba(16, 185, 129, 0.75);
+      background: rgba(16, 185, 129, 0.12);
+      box-shadow: 0 12px 30px rgba(16, 185, 129, 0.14);
+    }
+
+    .faq-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease, opacity 0.25s ease;
+      opacity: 0;
+    }
+
+    .faq-item.open .faq-content {
+      max-height: 360px;
+      opacity: 1;
+    }
+
+    .faq-item.open .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    .faq-chevron {
+      transition: transform 0.25s ease;
+    }
+  </style>
+</head>
+<body class="hero-grid min-h-screen antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+  <!-- الشريط العلوي -->
+  <header class="sticky top-0 z-40 border-b border-slate-800/80 bg-slate-950/80 backdrop-blur-xl">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
+      <a href="#top" class="flex items-center gap-3">
+        <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-emerald-400 via-teal-500 to-sky-500 text-slate-950 font-extrabold shadow-emeraldGlow">
+          UG
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="text-lg font-extrabold tracking-tight text-white">USSD Gaza</span>
+            <span class="rounded-full border border-emerald-400/30 bg-emerald-500/10 px-2 py-0.5 text-[11px] font-bold text-emerald-300">Release APK</span>
+          </div>
+          <p class="text-xs text-slate-400">تطبيق المحافظ المحلية عبر رموز USSD والاتصال</p>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-6 text-sm font-semibold text-slate-300 md:flex">
+        <a href="#flow-blueprint" class="transition hover:text-emerald-400">الخطاط والوظائف</a>
+        <a href="#features" class="transition hover:text-emerald-400">المزايا والأمان</a>
+        <a href="#daily-use" class="transition hover:text-emerald-400">تجربة الاستخدام</a>
+        <a href="#download-section" class="transition hover:text-emerald-400">التحميل والتثبيت</a>
+        <a href="#faq" class="transition hover:text-emerald-400">الأسئلة الشائعة</a>
+      </nav>
+
+      <a
+        href="#download-section"
+        class="inline-flex items-center gap-2 rounded-xl bg-emerald-500 px-4 py-2.5 text-xs sm:text-sm font-bold text-slate-950 transition hover:bg-emerald-400"
+      >
+        <span>تحميل APK</span>
+        <span>↓</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- قسم الترحيب والمعاينة -->
+    <section class="mx-auto max-w-7xl px-4 pt-10 pb-16 sm:px-6 lg:px-8 lg:pt-14">
+      <div class="grid items-center gap-10 lg:grid-cols-12">
+        <div class="space-y-6 lg:col-span-7">
+          <div class="inline-flex flex-wrap items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3.5 py-1.5 text-xs font-semibold text-emerald-300">
+            <span>✓</span>
+            <span>نسخة إطلاق موقّعة رسمياً (Signed Release) • مصممة لـ جوال باي و بال باي</span>
+          </div>
+
+          <h1 class="text-3xl font-extrabold leading-tight text-white sm:text-5xl sm:leading-[1.2]">
+            تنفيذ أوامر <span class="bg-gradient-to-l from-emerald-300 via-teal-200 to-sky-300 bg-clip-text text-transparent">USSD</span> و <span class="text-amber-300">CALL_PHONE</span> بوضوح وطمأنينة كاملة
+          </h1>
+
+          <p class="max-w-2xl text-base leading-relaxed text-slate-300 sm:text-lg">
+            تطبيق <strong class="text-white">USSD Gaza</strong> يرتب مسارات العمل لمحافظ <strong class="text-emerald-300">جوال باي</strong> و <strong class="text-sky-300">بال باي</strong> بواجهة عربية واضحة، مع إخفاء ومعاينة مقنّعة للرمز السري، ومسح فوري للـ <span class="numeric-ltr font-semibold text-amber-200">PIN</span>، وتشفير البيانات محلياً عبر <span class="numeric-ltr font-semibold text-emerald-200">AndroidKeyStore AES</span> دون إرسال بياناتك إلى خوادم خارجية.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3.5 pt-1">
+            <a
+              href="#download-section"
+              class="inline-flex items-center justify-center gap-2.5 rounded-2xl bg-gradient-to-l from-emerald-500 to-teal-400 px-6 py-3.5 text-sm font-extrabold text-slate-950 shadow-emeraldGlow transition hover:brightness-110"
+            >
+              <span>الانتقال إلى تحميل app-release.apk</span>
+              <span>←</span>
+            </a>
+            <a
+              href="#flow-blueprint"
+              class="inline-flex items-center justify-center gap-2 rounded-2xl border border-slate-700 bg-slate-900/80 px-5 py-3.5 text-sm font-bold text-slate-200 transition hover:border-emerald-500/40 hover:text-white"
+            >
+              <span>استعراض الخطاط الداخلي</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3 pt-2 sm:grid-cols-4">
+            <div class="glass-card rounded-2xl p-3.5">
+              <div class="text-xs text-slate-400">تشفير التخزين</div>
+              <div class="numeric-ltr mt-1 text-sm font-bold text-emerald-300">AES + KeyStore</div>
+            </div>
+            <div class="glass-card rounded-2xl p-3.5">
+              <div class="text-xs text-slate-400">إدارة PIN</div>
+              <div class="mt-1 text-sm font-bold text-amber-300">إخفاء ومسح فوري</div>
+            </div>
+            <div class="glass-card rounded-2xl p-3.5">
+              <div class="text-xs text-slate-400">النسخ الاحتياطي</div>
+              <div class="numeric-ltr mt-1 text-sm font-bold text-sky-300">allowBackup=false</div>
+            </div>
+            <div class="glass-card rounded-2xl p-3.5">
+              <div class="text-xs text-slate-400">السجلات الحساسة</div>
+              <div class="mt-1 text-sm font-bold text-emerald-300">محذوفة بالكامل</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- معاينة شاشة التطبيق المرتبطة بالخطاط -->
+        <div class="lg:col-span-5">
+          <div class="glass-card mx-auto max-w-sm rounded-[2rem] p-4 shadow-glass">
+            <div class="mb-3 flex items-center justify-between px-2 text-xs text-slate-400">
+              <span class="font-bold text-emerald-300">USSD GAZA</span>
+              <div class="flex items-center gap-1.5 rounded-xl bg-slate-900/90 p-1 border border-slate-800">
+                <button
+                  type="button"
+                  data-wallet-tab="jawwal"
+                  class="wallet-tab rounded-lg px-2.5 py-1 text-[11px] font-bold bg-emerald-500 text-slate-950 transition"
+                >
+                  جوال باي
+                </button>
+                <button
+                  type="button"
+                  data-wallet-tab="palpay"
+                  class="wallet-tab rounded-lg px-2.5 py-1 text-[11px] font-bold text-slate-300 hover:text-white transition"
+                >
+                  بال باي
+                </button>
+              </div>
+            </div>
+
+            <div class="rounded-3xl border border-slate-800 bg-slate-950/90 p-4 space-y-4">
+              <div class="flex items-center justify-between border-b border-slate-800/80 pb-3">
+                <div>
+                  <span id="previewStepBadge" class="inline-block rounded-full bg-emerald-500/15 px-2.5 py-0.5 text-[11px] font-bold text-emerald-300">
+                    المرحلة 1 • اختيار المسار
+                  </span>
+                  <h2 id="previewTitle" class="mt-1.5 text-base font-extrabold text-white">تجهيز أمر المحفظة</h2>
+                </div>
+                <span id="previewWalletBadge" class="rounded-xl border border-emerald-400/25 bg-emerald-500/10 px-2.5 py-1 text-xs font-bold text-emerald-300">
+                  جوال باي
+                </span>
+              </div>
+
+              <div class="rounded-2xl border border-slate-800/90 bg-slate-900/70 p-3.5 space-y-2.5">
+                <div class="flex items-center justify-between text-xs text-slate-400">
+                  <span>الرمز والبيانات المنسّقة</span>
+                  <span id="previewChannel" class="font-semibold text-sky-300">USSD / CALL_PHONE</span>
+                </div>
+                <div id="previewCommandBox" class="numeric-ltr rounded-xl bg-slate-950 px-3 py-2.5 text-right text-sm font-bold text-emerald-300 border border-slate-800">
+                  *...# • جوال باي
+                </div>
+                <p id="previewDescription" class="text-xs leading-relaxed text-slate-300">
+                  يحدد التطبيق نوع العملية والمحفظة المطلوبة في واجهة عربية واضحة قبل الانتقال لخطوة الإدخال والتنفيذ.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-2 gap-2.5 text-xs">
+                <div class="rounded-2xl border border-slate-800 bg-slate-900/50 p-3">
+                  <div class="text-slate-400">حالة الرمز السري</div>
+                  <div id="previewPinState" class="numeric-ltr mt-1 font-bold text-amber-300">•••• (Masked + Wipe)</div>
+                </div>
+                <div class="rounded-2xl border border-slate-800 bg-slate-900/50 p-3">
+                  <div class="text-slate-400">حفظ السجل</div>
+                  <div id="previewStoreState" class="mt-1 font-bold text-emerald-300">AES المشفّر محلياً</div>
+                </div>
+              </div>
+
+              <div class="flex items-center justify-between rounded-2xl border border-emerald-500/20 bg-emerald-500/5 px-3.5 py-2.5 text-xs">
+                <span class="text-slate-300">الوظيفة النشطة في الخطاط:</span>
+                <span id="previewFunctionTag" class="font-bold text-emerald-300">Route &amp; Input Guard</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم الخطاط والوظائف الداخلية -->
+    <section id="flow-blueprint" class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <div class="mb-8 flex flex-col justify-between gap-4 md:flex-row md:items-end">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">معمارية التشغيل الداخلية</span>
+          <h2 class="mt-1 text-2xl font-extrabold text-white sm:text-3xl">الخطاط والوظائف من الداخل</h2>
+          <p class="mt-2 max-w-2xl text-sm leading-relaxed text-slate-300 sm:text-base">
+            اضغط على أي مرحلة من الخطاط الداخلي للتطبيق لمعرفة الوظيفة المسؤولة عنها وكيف تنعكس مباشرة على شاشة المعاينة أعلاه.
+          </p>
+        </div>
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/70 px-4 py-2.5 text-xs text-slate-300">
+          مسار التنفيذ: <strong class="text-emerald-300">5 مراحل مترابطة</strong>
+        </div>
+      </div>
+
+      <div class="grid gap-4 md:grid-cols-5">
+        <button
+          type="button"
+          data-step-id="step-1"
+          class="flow-step-btn step-node-active glass-card flex flex-col justify-between rounded-3xl p-4 text-right transition hover:border-emerald-400/60"
+        >
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="numeric-ltr rounded-xl bg-emerald-500/15 px-2.5 py-1 text-xs font-extrabold text-emerald-300">01</span>
+              <span class="text-[11px] font-semibold text-slate-400">الواجهة</span>
+            </div>
+            <h3 class="mt-3 text-sm font-extrabold text-white">تحديد المحفظة والعملية</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-300">
+              اختيار مسار جوال باي أو بال باي وتجهيز الحقول الرقمية بوضوح.
+            </p>
+          </div>
+          <div class="mt-4 border-t border-slate-800/80 pt-2.5 text-[11px] font-bold text-emerald-300">
+            Wallet &amp; Action Router
+          </div>
+        </button>
+
+        <button
+          type="button"
+          data-step-id="step-2"
+          class="flow-step-btn glass-card flex flex-col justify-between rounded-3xl p-4 text-right transition hover:border-emerald-400/60"
+        >
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="numeric-ltr rounded-xl bg-sky-500/15 px-2.5 py-1 text-xs font-extrabold text-sky-300">02</span>
+              <span class="text-[11px] font-semibold text-slate-400">الإدخال</span>
+            </div>
+            <h3 class="mt-3 text-sm font-extrabold text-white">المعاينة المقنّعة للـ PIN</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-300">
+              عرض معاينة آمنة ومقنّعة للرمز السري لتقليل أخطاء الإدخال دون كشفه.
+            </p>
+          </div>
+          <div class="mt-4 border-t border-slate-800/80 pt-2.5 text-[11px] font-bold text-sky-300">
+            Masked PIN Preview
+          </div>
+        </button>
+
+        <button
+          type="button"
+          data-step-id="step-3"
+          class="flow-step-btn glass-card flex flex-col justify-between rounded-3xl p-4 text-right transition hover:border-emerald-400/60"
+        >
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="numeric-ltr rounded-xl bg-amber-500/15 px-2.5 py-1 text-xs font-extrabold text-amber-300">03</span>
+              <span class="text-[11px] font-semibold text-slate-400">التنفيذ</span>
+            </div>
+            <h3 class="mt-3 text-sm font-extrabold text-white">إطلاق أمر USSD / الاتصال</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-300">
+              تشغيل أمر الاتصال والـ USSD عبر صلاحية <span class="numeric-ltr">CALL_PHONE</span> بعد التحقق.
+            </p>
+          </div>
+          <div class="mt-4 border-t border-slate-800/80 pt-2.5 text-[11px] font-bold text-amber-300">
+            USSD &amp; Call Dispatcher
+          </div>
+        </button>
+
+        <button
+          type="button"
+          data-step-id="step-4"
+          class="flow-step-btn glass-card flex flex-col justify-between rounded-3xl p-4 text-right transition hover:border-emerald-400/60"
+        >
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="numeric-ltr rounded-xl bg-rose-500/15 px-2.5 py-1 text-xs font-extrabold text-rose-300">04</span>
+              <span class="text-[11px] font-semibold text-slate-400">التنظيف</span>
+            </div>
+            <h3 class="mt-3 text-sm font-extrabold text-white">مسح فوري للرمز واللوجات</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-300">
+              تفريغ الـ PIN فور الاستخدام وإزالة أي سجلات نصية حساسة من الكود.
+            </p>
+          </div>
+          <div class="mt-4 border-t border-slate-800/80 pt-2.5 text-[11px] font-bold text-rose-300">
+            Instant PIN Wipe &amp; Clean Log
+          </div>
+        </button>
+
+        <button
+          type="button"
+          data-step-id="step-5"
+          class="flow-step-btn glass-card flex flex-col justify-between rounded-3xl p-4 text-right transition hover:border-emerald-400/60"
+        >
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="numeric-ltr rounded-xl bg-emerald-500/15 px-2.5 py-1 text-xs font-extrabold text-emerald-300">05</span>
+              <span class="text-[11px] font-semibold text-slate-400">التخزين</span>
+            </div>
+            <h3 class="mt-3 text-sm font-extrabold text-white">حفظ مشفّر في TransactionStore</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-slate-300">
+              تشفير السجل محلياً بمفاتيح <span class="numeric-ltr">AndroidKeyStore AES</span> مع تعطيل النسخ الاحتياطي.
+            </p>
+          </div>
+          <div class="mt-4 border-t border-slate-800/80 pt-2.5 text-[11px] font-bold text-emerald-300">
+            Encrypted TransactionStore
+          </div>
+        </button>
+      </div>
+
+      <!-- بطاقة تفصيل المرحلة المختارة -->
+      <div id="stepDetailCard" class="glass-card mt-6 rounded-3xl p-6">
+        <div class="grid gap-6 lg:grid-cols-12">
+          <div class="space-y-2 lg:col-span-7">
+            <div class="flex items-center gap-2.5">
+              <span id="detailStepBadge" class="rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-extrabold text-emerald-300">
+                المرحلة 01 • اختيار المحفظة والعملية
+              </span>
+              <span id="detailModuleName" class="numeric-ltr text-xs font-semibold text-slate-400">
+                Wallet &amp; Action Router
+              </span>
+            </div>
+            <h3 id="detailStepTitle" class="text-xl font-extrabold text-white">
+              تجهيز مسار جوال باي أو بال باي بوضوح
+            </h3>
+            <p id="detailStepBody" class="text-sm leading-relaxed text-slate-300">
+              تبدأ رحلة المستخدم بتحديد المحفظة والخدمة المطلوبة في واجهة عربية منظمة تعرض الأرقام والقيم بوضوح قبل إرسال أي أمر هاتفي.
+            </p>
+          </div>
+
+          <div class="grid gap-3 sm:grid-cols-2 lg:col-span-5">
+            <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-4">
+              <div class="text-xs font-bold text-emerald-300">المدخلات المتوقعة</div>
+              <p id="detailInputs" class="mt-1.5 text-xs leading-relaxed text-slate-300">
+                اختيار المحفظة، نوع العملية، والبيانات الرقمية اللازمة للتنفيذ.
+              </p>
+            </div>
+            <div class="rounded-2xl border border-slate-800 bg-slate-900/70 p-4">
+              <div class="text-xs font-bold text-sky-300">الضمانات الداخلية</div>
+              <p id="detailGuarantees" class="mt-1.5 text-xs leading-relaxed text-slate-300">
+                تنسيق عربي RTL متناسق مع عرض واضح للأرقام ومنع الإرسال العشوائي.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم المزايا والأمان -->
+    <section id="features" class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <div class="mb-8">
+        <span class="text-xs font-bold uppercase tracking-wider text-sky-400">حماية وتنظيم عملي</span>
+        <h2 class="mt-1 text-2xl font-extrabold text-white sm:text-3xl">الوظائف والمزايا الأساسية</h2>
+      </div>
+
+      <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <article class="glass-card rounded-3xl p-6">
+          <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-emerald-500/15 text-lg font-extrabold text-emerald-300">
+            🔐
+          </div>
+          <h3 class="mt-4 text-lg font-extrabold text-white">تشفير AES عبر AndroidKeyStore</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-300">
+            يعتمد <span class="numeric-ltr font-semibold text-emerald-300">TransactionStore</span> على مفاتيح محمية في <span class="numeric-ltr font-semibold text-emerald-300">AndroidKeyStore</span> لتشفير البيانات المحلية بحيث يصعب قراءتها خارج التطبيق.
+          </p>
+        </article>
+
+        <article class="glass-card rounded-3xl p-6">
+          <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-amber-500/15 text-lg font-extrabold text-amber-300">
+            🧹
+          </div>
+          <h3 class="mt-4 text-lg font-extrabold text-white">مسح فوري للـ PIN ومعاينة مقنّعة</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-300">
+            تساعد المعاينة المقنّعة على التأكد من الإدخال دون كشف الرمز السري، ويتم مسح القيمة فور الانتهاء من استخدامها.
+          </p>
+        </article>
+
+        <article class="glass-card rounded-3xl p-6">
+          <div class="flex h-11 w-11 items-center justify-center rounded-2xl bg-sky-500/15 text-lg font-extrabold text-sky-300">
+            🛡️
+          </div>
+          <h3 class="mt-4 text-lg font-extrabold text-white">إعدادات Manifest مضبوطة</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-300">
+            تم تنظيف <span class="numeric-ltr font-semibold text-sky-300">AndroidManifest.xml</span> وضبط <span class="numeric-ltr font-semibold text-sky-300">android:allowBackup="false"</span> وإزالة السجلات الحساسة لتقليل احتمالات تسرب البيانات.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- قسم تجربة الاستخدام اليومية -->
+    <section id="daily-use" class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <div class="glass-card rounded-[2rem] p-6 sm:p-8">
+        <div class="flex flex-col justify-between gap-4 border-b border-slate-800 pb-6 md:flex-row md:items-center">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-amber-300">مصمم للاستخدام الفعلي</span>
+            <h2 class="mt-1 text-2xl font-extrabold text-white sm:text-3xl">تجربة الاستخدام اليومية</h2>
+          </div>
+
+          <div class="inline-flex rounded-2xl border border-slate-800 bg-slate-950/90 p-1">
+            <button
+              type="button"
+              data-audience-tab="family"
+              class="audience-btn rounded-xl bg-amber-400 px-4 py-2 text-xs font-extrabold text-slate-950 transition"
+            >
+              للاستخدام العائلي المباشر
+            </button>
+            <button
+              type="button"
+              data-audience-tab="release"
+              class="audience-btn rounded-xl px-4 py-2 text-xs font-bold text-slate-300 transition hover:text-white"
+            >
+              للتوزيع والتحقق من النسخة
+            </button>
+          </div>
+        </div>
+
+        <div id="audienceContent" class="mt-6 grid gap-4 md:grid-cols-3">
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/65 p-5">
+            <div class="text-xs font-bold text-emerald-300">01 • وضوح الواجهة</div>
+            <h3 class="mt-1.5 text-base font-extrabold text-white">خطوات سهلة دون تعقيد</h3>
+            <p class="mt-2 text-xs leading-relaxed text-slate-300">
+              واجهة عربية واضحة تركز على الخطوات الأساسية لتنفيذ أوامر جوال باي وبال باي بسهولة وثقة.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/65 p-5">
+            <div class="text-xs font-bold text-sky-300">02 • صلاحية الاتصال</div>
+            <h3 class="mt-1.5 text-base font-extrabold text-white">طلب صريح عند الحاجة</h3>
+            <p class="mt-2 text-xs leading-relaxed text-slate-300">
+              تُمنح صلاحية <span class="numeric-ltr font-semibold">CALL_PHONE</span> بوضوح لتمرير أوامر USSD والاتصال بالمحفظة المطلوبة.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-slate-800 bg-slate-900/65 p-5">
+            <div class="text-xs font-bold text-amber-300">03 • خصوصية محلية</div>
+            <h3 class="mt-1.5 text-base font-extrabold text-white">بدون حسابات أو خوادم خارجية</h3>
+            <p class="mt-2 text-xs leading-relaxed text-slate-300">
+              يعمل التطبيق محلياً على جهاز المستخدم مع تشفير البيانات المخزنة ومسح الرمز السري فور استخدامه.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم التحميل والتثبيت والتحقق -->
+    <section id="download-section" class="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+      <div class="grid gap-8 lg:grid-cols-12">
+        <!-- صندوق التحميل المباشر -->
+        <div class="glass-card rounded-[2rem] p-6 sm:p-8 lg:col-span-6 flex flex-col justify-between space-y-6">
+          <div class="space-y-4">
+            <div class="flex items-center justify-between gap-2">
+              <span class="rounded-full bg-emerald-500/15 px-3 py-1 text-xs font-extrabold text-emerald-300">
+                الملف الموقّع جاهز للتضمين
+              </span>
+              <span class="numeric-ltr text-xs font-semibold text-slate-400">./app-release.apk</span>
+            </div>
+
+            <h2 class="text-2xl font-extrabold text-white sm:text-3xl">تحميل تطبيق USSD Gaza</h2>
+            <p class="text-sm leading-relaxed text-slate-300">
+              ضع ملف <span class="numeric-ltr font-bold text-emerald-300">app-release.apk</span> في نفس المجلد المجاور لملف <span class="numeric-ltr font-bold text-white">index.html</span> ليبدأ التحميل مباشرة عند الضغط على الزر أدناه.
+            </p>
+
+            <div class="rounded-2xl border border-slate-800 bg-slate-950/80 p-4 space-y-2.5 text-xs">
+              <div class="flex items-center justify-between">
+                <span class="text-slate-400">اسم الملف المربوط:</span>
+                <span class="numeric-ltr font-bold text-white">app-release.apk</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-slate-400">نوع النسخة:</span>
+                <span class="font-bold text-emerald-300">Signed Release APK</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-slate-400">النسخ الاحتياطي للبيانات:</span>
+                <span class="numeric-ltr font-bold text-sky-300">allowBackup="false"</span>
+              </div>
+            </div>
+
+            <!-- بصمة SHA-256 -->
+            <div class="rounded-2xl border border-amber-500/25 bg-amber-500/5 p-4 space-y-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-bold text-amber-300">بصمة التحقق SHA-256 للملف:</span>
+                <button
+                  type="button"
+                  id="copyShaBtn"
+                  class="rounded-lg border border-amber-400/30 bg-amber-500/10 px-2.5 py-1 text-[11px] font-bold text-amber-200 transition hover:bg-amber-500/20"
+                >
+                  نسخ البصمة
+                </button>
+              </div>
+              <div id="sha256Value" class="numeric-ltr break-all rounded-xl bg-slate-950/90 p-2.5 text-[11px] text-slate-200 border border-slate-800">
+                e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+              </div>
+              <p class="text-[11px] text-slate-400">
+                ملاحظة: استبدل القيمة أعلاه ببصمة <span class="numeric-ltr">SHA-256</span> الفعلية لملف <span class="numeric-ltr">app-release.apk</span> النهائي قبل النشر.
+              </p>
+            </div>
+          </div>
+
+          <div class="space-y-3">
+            <a
+              id="apkDownloadAnchor"
+              href="./app-release.apk"
+              download="USSD-Gaza-release.apk"
+              class="flex w-full items-center justify-center gap-2.5 rounded-2xl bg-emerald-500 px-6 py-4 text-sm font-extrabold text-slate-950 shadow-emeraldGlow transition hover:bg-emerald-400"
+            >
+              <span>تحميل ملف app-release.apk الآن</span>
+              <span>↓</span>
+            </a>
+
+            <div class="flex flex-wrap items-center justify-between gap-2 text-xs">
+              <span id="downloadStatus" class="text-slate-400">جاهز لتحميل ملف ./app-release.apk</span>
+              <button
+                type="button"
+                id="openVerifyModalBtn"
+                class="font-bold text-sky-300 underline decoration-sky-400/40 underline-offset-4 hover:text-sky-200"
+              >
+                فحص دليل التحقق الأمني
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- خطوات التثبيت على هاتف أندرويد -->
+        <div class="glass-card rounded-[2rem] p-6 sm:p-8 lg:col-span-6 space-y-5">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">تثبيت هادئ وواضح</span>
+            <h3 class="mt-1 text-2xl font-extrabold text-white">خطوات التثبيت على الهاتف</h3>
+            <p class="mt-1.5 text-sm text-slate-300">
+              اتبع هذه الخطوات البسيطة لتثبيت النسخة الموقّعة بأمان على جهاز أندرويد:
+            </p>
+          </div>
+
+          <ol class="space-y-3.5 text-sm">
+            <li class="flex gap-3.5 rounded-2xl border border-slate-800 bg-slate-900/65 p-4">
+              <span class="numeric-ltr flex h-7 w-7 shrink-0 items-center justify-center rounded-xl bg-emerald-500/20 text-xs font-extrabold text-emerald-300">1</span>
+              <div>
+                <div class="font-bold text-white">تحميل ملف app-release.apk</div>
+                <p class="mt-1 text-xs leading-relaxed text-slate-300">
+                  اضغط على زر التحميل واحفظ ملف <span class="numeric-ltr">app-release.apk</span> على الهاتف (وإذا كانت هناك نسخة قديمة بتوقيع مختلف فاحذفها أولاً).
+                </p>
+              </div>
+            </li>
+
+            <li class="flex gap-3.5 rounded-2xl border border-slate-800 bg-slate-900/65 p-4">
+              <span class="numeric-ltr flex h-7 w-7 shrink-0 items-center justify-center rounded-xl bg-sky-500/20 text-xs font-extrabold text-sky-300">2</span>
+              <div>
+                <div class="font-bold text-white">السماح بالتثبيت من هذا المصدر</div>
+                <p class="mt-1 text-xs leading-relaxed text-slate-300">
+                  إذا طلب النظام الإذن لتثبيت التطبيقات من المتصفح أو مدير الملفات، فعّل الخيار ثم عد لمتابعة التثبيت.
+                </p>
+              </div>
+            </li>
+
+            <li class="flex gap-3.5 rounded-2xl border border-slate-800 bg-slate-900/65 p-4">
+              <span class="numeric-ltr flex h-7 w-7 shrink-0 items-center justify-center rounded-xl bg-amber-500/20 text-xs font-extrabold text-amber-300">3</span>
+              <div>
+                <div class="font-bold text-white">تشغيل التطبيق ومنح صلاحية الاتصال</div>
+                <p class="mt-1 text-xs leading-relaxed text-slate-300">
+                  افتح <strong class="text-white">USSD Gaza</strong> ومنح صلاحية <span class="numeric-ltr font-semibold">CALL_PHONE</span> عند بدء تنفيذ أوامر المحفظة.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- قسم الأسئلة الشائعة -->
+    <section id="faq" class="mx-auto max-w-4xl px-4 py-14 sm:px-6 lg:px-8">
+      <div class="mb-8 text-center">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">إجابات مباشرة</span>
+        <h2 class="mt-1 text-2xl font-extrabold text-white sm:text-3xl">الأسئلة الشائعة</h2>
+      </div>
+
+      <div class="space-y-3.5">
+        <div class="faq-item glass-card open rounded-2xl p-5">
+          <button type="button" class="faq-trigger flex w-full items-center justify-between gap-4 text-right">
+            <span class="text-sm font-extrabold text-white sm:text-base">لماذا يظهر تحذير التثبيت الخارجي عند تحميل ملف APK؟</span>
+            <span class="faq-chevron text-emerald-300">⌄</span>
+          </button>
+          <div class="faq-content">
+            <p class="pt-3 text-xs leading-relaxed text-slate-300 sm:text-sm">
+              هذا تنبيه قياسي في نظام أندرويد لأي ملف <span class="numeric-ltr">APK</span> يتم تثبيته خارج متجر النظام لأول مرة. تفعيل السماح للمصدر المستخدم ثم إتمام التثبيت يحل الأمر مباشرة.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item glass-card rounded-2xl p-5">
+          <button type="button" class="faq-trigger flex w-full items-center justify-between gap-4 text-right">
+            <span class="text-sm font-extrabold text-white sm:text-base">كيف يتم التعامل مع الرمز السري PIN وبيانات العمليات؟</span>
+            <span class="faq-chevron text-emerald-300">⌄</span>
+          </button>
+          <div class="faq-content">
+            <p class="pt-3 text-xs leading-relaxed text-slate-300 sm:text-sm">
+              تعتمد النسخة على معاينة مقنّعة ومسح فوري للرمز السري بعد الاستخدام، مع إزالة السجلات النصية الحساسة وتشفير بيانات <span class="numeric-ltr">TransactionStore</span> عبر <span class="numeric-ltr">AndroidKeyStore AES</span> وضبط <span class="numeric-ltr">allowBackup="false"</span>.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item glass-card rounded-2xl p-5">
+          <button type="button" class="faq-trigger flex w-full items-center justify-between gap-4 text-right">
+            <span class="text-sm font-extrabold text-white sm:text-base">كيف أتأكد أن زر التحميل يربط ملف app-release.apk فعلياً؟</span>
+            <span class="faq-chevron text-emerald-300">⌄</span>
+          </button>
+          <div class="faq-content">
+            <p class="pt-3 text-xs leading-relaxed text-slate-300 sm:text-sm">
+              ضع ملف <span class="numeric-ltr">app-release.apk</span> في المجلد نفسه الذي يوجد به <span class="numeric-ltr">index.html</span> بنفس الاسم تماماً، ثم افتح الصفحة عبر خادم ويب محلي أو استضافة فعلية واختبر النقر على زر التحميل.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- التذييل -->
+  <footer class="border-t border-slate-800/80 bg-slate-950/85 py-8">
+    <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 text-center text-xs text-slate-400 sm:flex-row sm:text-right sm:px-6 lg:px-8">
+      <div>
+        <span class="font-bold text-white">USSD Gaza</span> — صفحة تحميل وتعريف النسخة الموقّعة (`Release APK`).
+      </div>
+      <div class="numeric-ltr">
+        Signed Release • AndroidKeyStore AES • allowBackup=false
+      </div>
+    </div>
+  </footer>
+
+  <!-- نافذة التحقق الأمني -->
+  <div id="verifyModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 p-4 backdrop-blur-sm" aria-hidden="true">
+    <div class="glass-card w-full max-w-lg rounded-3xl p-6 space-y-4">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-3">
+        <h3 class="text-lg font-extrabold text-white">قائمة التحقق قبل مشاركة الملف</h3>
+        <button type="button" id="closeVerifyModalBtn" class="rounded-xl border border-slate-700 px-2.5 py-1 text-xs font-bold text-slate-300 hover:text-white">
+          إغلاق ✕
+        </button>
+      </div>
+      <ul class="space-y-2.5 text-xs leading-relaxed text-slate-300">
+        <li>• تأكد أن الملف المرفق هو <span class="numeric-ltr font-bold text-emerald-300">app-release.apk</span> الموقّع بمفتاح <span class="numeric-ltr">.jks</span> وليس نسخة <span class="numeric-ltr">debug</span>.</li>
+        <li>• تأكد من وجود <span class="numeric-ltr font-bold text-white">app-release.apk</span> في المجلد نفسه مع <span class="numeric-ltr font-bold text-white">index.html</span>.</li>
+        <li>• حدّث قيمة <span class="numeric-ltr font-bold text-amber-300">SHA-256</span> في الصفحة لتطابق البصمة الفعلية للملف النهائي.</li>
+      </ul>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const STEP_FLOW_DATA = {
+        'step-1': {
+          badge: 'المرحلة 01 • اختيار المحفظة والعملية',
+          module: 'Wallet & Action Router',
+          title: 'تجهيز مسار جوال باي أو بال باي بوضوح',
+          body: 'تبدأ رحلة المستخدم بتحديد المحفظة والخدمة المطلوبة في واجهة عربية منظمة تعرض الأرقام والقيم بوضوح قبل إرسال أي أمر هاتفي.',
+          inputs: 'اختيار المحفظة، نوع العملية، والبيانات الرقمية اللازمة للتنفيذ.',
+          guarantees: 'تنسيق عربي RTL متناسق مع عرض واضح للأرقام ومنع الإرسال العشوائي.',
+          pinState: 'جاهز للإدخال (Masked)',
+          storeState: 'AES المشفّر محلياً',
+          functionTag: 'Wallet & Action Router',
+          commandPrefix: '*...#'
+        },
+        'step-2': {
+          badge: 'المرحلة 02 • المعاينة المقنّعة للـ PIN',
+          module: 'Masked PIN Preview',
+          title: 'عرض معاينة آمنة ومقنّعة للرمز السري',
+          body: 'تتيح المعاينة المقنّعة التحقق من إدخال الرمز السري دون إظهاره مكشوفاً على الشاشة، مع الحفاظ على وضوح الحقول الرقمية.',
+          inputs: 'إدخال الرمز السري للعملية في حقل مخصص.',
+          guarantees: 'معاينة مقنّعة للرمز السري وتقليل أخطاء الإدخال.',
+          pinState: '•••• (معاينة مقنّعة)',
+          storeState: 'لا يُحفظ كنص مكشوف',
+          functionTag: 'Masked PIN Preview',
+          commandPrefix: '*...*PIN#'
+        },
+        'step-3': {
+          badge: 'المرحلة 03 • إطلاق أمر USSD / الاتصال',
+          module: 'USSD & Call Dispatcher',
+          title: 'إرسال أمر USSD والاتصال عبر CALL_PHONE',
+          body: 'بعد اكتمال التحقق من البيانات، يمرر التطبيق الأمر إلى نظام الهاتف عبر صلاحية CALL_PHONE لتنفيذ العملية المطلوبة.',
+          inputs: 'الأمر المنسّق للمحفظة وصلاحية CALL_PHONE.',
+          guarantees: 'التحقق من الجاهزية قبل إطلاق أمر الاتصال والـ USSD.',
+          pinState: 'قيد التنفيذ الآمن',
+          storeState: 'AES المشفّر محلياً',
+          functionTag: 'USSD & Call Dispatcher',
+          commandPrefix: 'CALL_PHONE • USSD'
+        },
+        'step-4': {
+          badge: 'المرحلة 04 • مسح فوري للرمز واللوجات',
+          module: 'Instant PIN Wipe & Clean Log',
+          title: 'تفريغ فوري للـ PIN وإزالة السجلات الحساسة',
+          body: 'فور استخدام الرمز السري يتم مسحه من الذاكرة والحقول، كما تم تنظيف الكود من السجلات الحساسة (Logs) التي قد تسرّب بيانات المستخدم.',
+          inputs: 'انتهاء دورة استخدام الرمز السري.',
+          guarantees: 'مسح فوري للـ PIN وإزالة السجلات الحساسة بالكامل.',
+          pinState: 'ممسوح فوراً بعد الاستخدام',
+          storeState: 'بدون سجلات حساسة',
+          functionTag: 'Instant PIN Wipe & Clean Log',
+          commandPrefix: 'PIN Cleared • Clean Log'
+        },
+        'step-5': {
+          badge: 'المرحلة 05 • حفظ مشفّر في TransactionStore',
+          module: 'Encrypted TransactionStore',
+          title: 'تشفير السجل محلياً عبر AndroidKeyStore AES',
+          body: 'تُحفظ بيانات السجل داخل TransactionStore بتشفير AES مدعوم بـ AndroidKeyStore مع ضبط allowBackup="false" في AndroidManifest.xml.',
+          inputs: 'بيانات العملية المراد تسجيلها محلياً.',
+          guarantees: 'تشفير AES عبر AndroidKeyStore وتعطيل النسخ الاحتياطي التلقائي.',
+          pinState: 'غير مخزّن نهائياً',
+          storeState: 'مشفر عبر KeyStore AES',
+          functionTag: 'Encrypted TransactionStore',
+          commandPrefix: 'KeyStore AES • No Backup'
+        }
+      };
+
+      const WALLET_LABELS = {
+        jawwal: { name: 'جوال باي', sample: '*111#' },
+        palpay: { name: 'بال باي', sample: '*222#' }
+      };
+
+      const AUDIENCE_CARDS = {
+        family: [
+          {
+            badge: '01 • وضوح الواجهة',
+            title: 'خطوات سهلة دون تعقيد',
+            text: 'واجهة عربية واضحة تركز على الخطوات الأساسية لتنفيذ أوامر جوال باي وبال باي بسهولة وثقة.'
+          },
+          {
+            badge: '02 • صلاحية الاتصال',
+            title: 'طلب صريح عند الحاجة',
+            text: 'تُمنح صلاحية CALL_PHONE بوضوح لتمرير أوامر USSD والاتصال بالمحفظة المطلوبة.'
+          },
+          {
+            badge: '03 • خصوصية محلية',
+            title: 'بدون حسابات أو خوادم خارجية',
+            text: 'يعمل التطبيق محلياً على جهاز المستخدم مع تشفير البيانات المخزنة ومسح الرمز السري فور استخدامه.'
+          }
+        ],
+        release: [
+          {
+            badge: '01 • توقيع Release رسمي',
+            title: 'ملف app-release.apk موقّع',
+            text: 'توليد نسخة release موقّعة بملف Keystore (.jks) وتجنب نسخ الاختبار غير الموقّعة عند التوزيع.'
+          },
+          {
+            badge: '02 • إعدادات Manifest نظيفة',
+            title: 'allowBackup="false" وسجلات نظيفة',
+            text: 'ضبط خصائص الأمان في AndroidManifest.xml وإزالة اللوجات الحساسة قبل بناء النسخة النهائية.'
+          },
+          {
+            badge: '03 • تحقق SHA-256',
+            title: 'مطابقة بصمة الملف قبل التثبيت',
+            text: 'إتاحة بصمة التحقق للمستخدم لمطابقتها والتأكد من سلامة الملف المرفوع بجوار الصفحة.'
+          }
+        ]
+      };
+
+      const state = {
+        wallet: 'jawwal',
+        stepId: 'step-1',
+        audience: 'family',
+        downloadTriggered: false
+      };
+
+      window.__USSD_GAZA_STATE__ = state;
+
+      function updatePreview() {
+        const step = STEP_FLOW_DATA[state.stepId] || STEP_FLOW_DATA['step-1'];
+        const wallet = WALLET_LABELS[state.wallet] || WALLET_LABELS.jawwal;
+
+        const previewStepBadge = document.getElementById('previewStepBadge');
+        const previewTitle = document.getElementById('previewTitle');
+        const previewWalletBadge = document.getElementById('previewWalletBadge');
+        const previewCommandBox = document.getElementById('previewCommandBox');
+        const previewDescription = document.getElementById('previewDescription');
+        const previewPinState = document.getElementById('previewPinState');
+        const previewStoreState = document.getElementById('previewStoreState');
+        const previewFunctionTag = document.getElementById('previewFunctionTag');
+
+        if (previewStepBadge) previewStepBadge.textContent = step.badge;
+        if (previewTitle) previewTitle.textContent = step.title;
+        if (previewWalletBadge) previewWalletBadge.textContent = wallet.name;
+        if (previewCommandBox) previewCommandBox.textContent = `${wallet.sample} • ${step.commandPrefix}`;
+        if (previewDescription) previewDescription.textContent = step.body;
+        if (previewPinState) previewPinState.textContent = step.pinState;
+        if (previewStoreState) previewStoreState.textContent = step.storeState;
+        if (previewFunctionTag) previewFunctionTag.textContent = step.functionTag;
+
+        const detailStepBadge = document.getElementById('detailStepBadge');
+        const detailModuleName = document.getElementById('detailModuleName');
+        const detailStepTitle = document.getElementById('detailStepTitle');
+        const detailStepBody = document.getElementById('detailStepBody');
+        const detailInputs = document.getElementById('detailInputs');
+        const detailGuarantees = document.getElementById('detailGuarantees');
+
+        if (detailStepBadge) detailStepBadge.textContent = step.badge;
+        if (detailModuleName) detailModuleName.textContent = step.module;
+        if (detailStepTitle) detailStepTitle.textContent = step.title;
+        if (detailStepBody) detailStepBody.textContent = step.body;
+        if (detailInputs) detailInputs.textContent = step.inputs;
+        if (detailGuarantees) detailGuarantees.textContent = step.guarantees;
+      }
+
+      // أزرار تبديل المحفظة
+      document.querySelectorAll('.wallet-tab').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const selected = btn.getAttribute('data-wallet-tab');
+          if (!selected) return;
+          state.wallet = selected;
+
+          document.querySelectorAll('.wallet-tab').forEach((tab) => {
+            const active = tab.getAttribute('data-wallet-tab') === selected;
+            tab.classList.toggle('bg-emerald-500', active);
+            tab.classList.toggle('text-slate-950', active);
+            tab.classList.toggle('text-slate-300', !active);
+          });
+
+          updatePreview();
+        });
+      });
+
+      // أزرار الخطاط الداخلي
+      document.querySelectorAll('.flow-step-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const stepId = btn.getAttribute('data-step-id');
+          if (!stepId || !STEP_FLOW_DATA[stepId]) return;
+          state.stepId = stepId;
+
+          document.querySelectorAll('.flow-step-btn').forEach((item) => {
+            item.classList.toggle('step-node-active', item.getAttribute('data-step-id') === stepId);
+          });
+
+          updatePreview();
+        });
+      });
+
+      // أزرار تجربة الاستخدام
+      const audienceContent = document.getElementById('audienceContent');
+      document.querySelectorAll('.audience-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const key = btn.getAttribute('data-audience-tab');
+          if (!key || !AUDIENCE_CARDS[key] || !audienceContent) return;
+          state.audience = key;
+
+          document.querySelectorAll('.audience-btn').forEach((item) => {
+            const active = item.getAttribute('data-audience-tab') === key;
+            item.classList.toggle('bg-amber-400', active);
+            item.classList.toggle('text-slate-950', active);
+            item.classList.toggle('text-slate-300', !active);
+          });
+
+          audienceContent.innerHTML = AUDIENCE_CARDS[key]
+            .map(
+              (card) => `
+              <div class="rounded-2xl border border-slate-800 bg-slate-900/65 p-5">
+                <div class="text-xs font-bold text-emerald-300">${card.badge}</div>
+                <h3 class="mt-1.5 text-base font-extrabold text-white">${card.title}</h3>
+                <p class="mt-2 text-xs leading-relaxed text-slate-300">${card.text}</p>
+              </div>
+            `
+            )
+            .join('');
+        });
+      });
+
+      // الأسئلة الشائعة
+      document.querySelectorAll('.faq-trigger').forEach((trigger) => {
+        trigger.addEventListener('click', () => {
+          const item = trigger.closest('.faq-item');
+          if (item) {
+            item.classList.toggle('open');
+          }
+        });
+      });
+
+      // زر تحميل ملف APK
+      const apkDownloadAnchor = document.getElementById('apkDownloadAnchor');
+      const downloadStatus = document.getElementById('downloadStatus');
+      if (apkDownloadAnchor) {
+        apkDownloadAnchor.addEventListener('click', () => {
+          state.downloadTriggered = true;
+          if (downloadStatus) {
+            downloadStatus.textContent = 'تم طلب تحميل ./app-release.apk — تأكد من وجود الملف بجانب index.html';
+            downloadStatus.classList.remove('text-slate-400');
+            downloadStatus.classList.add('text-emerald-300', 'font-semibold');
+          }
+        });
+      }
+
+      // نسخ بصمة SHA-256
+      const copyShaBtn = document.getElementById('copyShaBtn');
+      const sha256Value = document.getElementById('sha256Value');
+      if (copyShaBtn && sha256Value) {
+        copyShaBtn.addEventListener('click', async () => {
+          const textToCopy = (sha256Value.textContent || '').trim();
+          if (!textToCopy) return;
+          try {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              await navigator.clipboard.writeText(textToCopy);
+            } else {
+              const tempArea = document.createElement('textarea');
+              tempArea.value = textToCopy;
+              document.body.appendChild(tempArea);
+              tempArea.select();
+              document.execCommand('copy');
+              document.body.removeChild(tempArea);
+            }
+            copyShaBtn.textContent = 'تم النسخ ✓';
+            setTimeout(() => {
+              copyShaBtn.textContent = 'نسخ البصمة';
+            }, 2000);
+          } catch (_) {
+            copyShaBtn.textContent = 'تعذر النسخ';
+          }
+        });
+      }
+
+      // نافذة التحقق الأمني
+      const verifyModal = document.getElementById('verifyModal');
+      const openVerifyModalBtn = document.getElementById('openVerifyModalBtn');
+      const closeVerifyModalBtn = document.getElementById('closeVerifyModalBtn');
+
+      function setModalOpen(isOpen) {
+        if (!verifyModal) return;
+        verifyModal.classList.toggle('hidden', !isOpen);
+        verifyModal.classList.toggle('flex', isOpen);
+        verifyModal.setAttribute('aria-hidden', String(!isOpen));
+      }
+
+      if (openVerifyModalBtn) {
+        openVerifyModalBtn.addEventListener('click', () => setModalOpen(true));
+      }
+      if (closeVerifyModalBtn) {
+        closeVerifyModalBtn.addEventListener('click', () => setModalOpen(false));
+      }
+      if (verifyModal) {
+        verifyModal.addEventListener('click', (e) => {
+          if (e.target === verifyModal) setModalOpen(false);
+        });
+      }
+
+      updatePreview();
+    })();
+  </script>
+</body>
+</html>
